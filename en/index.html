@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SphereCam — 360° photo spheres on your iPhone</title>
+  <meta name="description" content="SphereCam guides you through shooting a full 360° photo sphere on iPhone and stitches it right on the phone, offline.">
+  <link rel="alternate" hreflang="zh-Hant" href="https://spherecam.ssarcandy.tw/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/en/">SphereCam</a>
+      <nav>
+        <a href="/en/privacy.html">Privacy</a>
+        <a href="https://github.com/SSARCandy/spherecam-site/issues">Feedback</a>
+        <a href="/" lang="zh-Hant">中文</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div>
+        <h1>360° photo spheres<br>on your iPhone</h1>
+        <p>Follow the dots around you and SphereCam stitches the shots into a full sphere. Alignment, seams and blending all happen on the phone: nothing is uploaded, no network needed.</p>
+        <span class="button disabled">TestFlight beta coming soon</span>
+        <p class="note">Requires an iPhone with iOS 18 or later.</p>
+      </div>
+      <svg viewBox="0 0 240 240" role="img" aria-label="A sphere with the shot positions">
+        <defs>
+          <radialGradient id="g" cx="38%" cy="32%" r="75%">
+            <stop offset="0" stop-color="#2a3340"/>
+            <stop offset="1" stop-color="#0f1318"/>
+          </radialGradient>
+        </defs>
+        <circle cx="120" cy="120" r="100" fill="url(#g)" stroke="#2d3540"/>
+        <g fill="none" stroke="#39434f" stroke-width="1">
+          <ellipse cx="120" cy="120" rx="100" ry="30"/>
+          <ellipse cx="120" cy="78" rx="80" ry="22"/>
+          <ellipse cx="120" cy="162" rx="80" ry="22"/>
+          <ellipse cx="120" cy="120" rx="30" ry="100"/>
+          <ellipse cx="120" cy="120" rx="70" ry="100"/>
+        </g>
+        <g fill="#f5c84c">
+          <circle cx="120" cy="100" r="6"/>
+          <circle cx="172" cy="94" r="5"/>
+          <circle cx="68" cy="94" r="5"/>
+          <circle cx="198" cy="84" r="3.5" opacity=".7"/>
+          <circle cx="42" cy="84" r="3.5" opacity=".7"/>
+          <circle cx="120" cy="184" r="5"/>
+          <circle cx="166" cy="178" r="4.5"/>
+          <circle cx="74" cy="178" r="4.5"/>
+        </g>
+        <circle cx="120" cy="100" r="13" fill="none" stroke="#f5c84c" stroke-width="2" opacity=".6"/>
+      </svg>
+    </div>
+
+    <section>
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Guided capture</h3>
+          <p>The screen marks where to aim next and shoots when you line up. 14 shots for a sphere, plus panorama and fisheye modes.</p>
+        </div>
+        <div class="feature">
+          <h3>Stitched on the phone</h3>
+          <p>Your photos never leave your iPhone. The camera is ready again right away while stitching runs in the background.</p>
+        </div>
+        <div class="feature">
+          <h3>High resolution</h3>
+          <p>8K to 16K depending on the phone's memory. The ultra-wide and main cameras shoot together, and the main camera's detail is used wherever it reaches.</p>
+        </div>
+        <div class="feature">
+          <h3>Quick preview</h3>
+          <p>A 4K version to look at as soon as the seams are found, replaced in place by the full size when it's ready.</p>
+        </div>
+        <div class="feature">
+          <h3>Low light</h3>
+          <p>In dim scenes, multi-frame capture keeps the noise down.</p>
+        </div>
+        <div class="feature">
+          <h3>Viewable anywhere</h3>
+          <p>JPEGs with 360° panorama metadata, so Google Photos, Facebook and others show them as spheres.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <a href="/en/privacy.html">Privacy policy</a>
+      <a href="https://github.com/SSARCandy/spherecam-site/issues">Feedback</a>
+      <a href="/" lang="zh-Hant">中文</a>
+      <p>© 2026 SSARCandy</p>
+    </footer>
+  </div>
+</body>
+</html>

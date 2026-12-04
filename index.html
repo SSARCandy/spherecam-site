@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SphereCam — 用 iPhone 拍 360° 球形全景</title>
+  <meta name="description" content="SphereCam 引導你在 iPhone 上拍出 360° 球形全景，所有合成都在手機上完成，不連網。">
+  <link rel="alternate" hreflang="en" href="https://spherecam.ssarcandy.tw/en/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/">SphereCam</a>
+      <nav>
+        <a href="/privacy.html">隱私權</a>
+        <a href="https://github.com/SSARCandy/spherecam-site/issues">回報問題</a>
+        <a href="/en/" lang="en">English</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div>
+        <h1>用 iPhone 拍<br>360° 球形全景</h1>
+        <p>跟著畫面上的點轉一圈，SphereCam 把照片接成一整顆球。對齊、接縫、融合全部在手機上完成，不上傳、不連網。</p>
+        <span class="button disabled">TestFlight 測試即將開放</span>
+        <p class="note">需要 iOS 18 以上的 iPhone。</p>
+      </div>
+      <svg viewBox="0 0 240 240" role="img" aria-label="球體與拍攝位置示意">
+        <defs>
+          <radialGradient id="g" cx="38%" cy="32%" r="75%">
+            <stop offset="0" stop-color="#2a3340"/>
+            <stop offset="1" stop-color="#0f1318"/>
+          </radialGradient>
+        </defs>
+        <circle cx="120" cy="120" r="100" fill="url(#g)" stroke="#2d3540"/>
+        <g fill="none" stroke="#39434f" stroke-width="1">
+          <ellipse cx="120" cy="120" rx="100" ry="30"/>
+          <ellipse cx="120" cy="78" rx="80" ry="22"/>
+          <ellipse cx="120" cy="162" rx="80" ry="22"/>
+          <ellipse cx="120" cy="120" rx="30" ry="100"/>
+          <ellipse cx="120" cy="120" rx="70" ry="100"/>
+        </g>
+        <g fill="#f5c84c">
+          <circle cx="120" cy="100" r="6"/>
+          <circle cx="172" cy="94" r="5"/>
+          <circle cx="68" cy="94" r="5"/>
+          <circle cx="198" cy="84" r="3.5" opacity=".7"/>
+          <circle cx="42" cy="84" r="3.5" opacity=".7"/>
+          <circle cx="120" cy="184" r="5"/>
+          <circle cx="166" cy="178" r="4.5"/>
+          <circle cx="74" cy="178" r="4.5"/>
+        </g>
+        <circle cx="120" cy="100" r="13" fill="none" stroke="#f5c84c" stroke-width="2" opacity=".6"/>
+      </svg>
+    </div>
+
+    <section>
+      <h2>特色</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>引導拍攝</h3>
+          <p>畫面上標出下一張要對準的地方，對準就自動拍。球體 14 張，另有全景與魚眼模式。</p>
+        </div>
+        <div class="feature">
+          <h3>完全在手機上合成</h3>
+          <p>照片不離開你的 iPhone。拍完立刻回到相機，合成在背景進行。</p>
+        </div>
+        <div class="feature">
+          <h3>高解析度</h3>
+          <p>依手機記憶體輸出 8K 到 16K；超廣角和主鏡頭同時拍，主鏡頭拍到的地方用主鏡頭的畫質。</p>
+        </div>
+        <div class="feature">
+          <h3>先看預覽</h3>
+          <p>接縫一做好就先給你看 4K 版本，完整畫質完成後原地換上。</p>
+        </div>
+        <div class="feature">
+          <h3>暗處也能拍</h3>
+          <p>光線不足時自動用多影格合成，降低雜訊。</p>
+        </div>
+        <div class="feature">
+          <h3>到處都能看</h3>
+          <p>輸出 JPEG 並寫入 360° 全景資訊，Google 相簿、Facebook 等都能用 360° 方式瀏覽。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <a href="/privacy.html">隱私權政策</a>
+      <a href="https://github.com/SSARCandy/spherecam-site/issues">回報問題</a>
+      <a href="/en/" lang="en">English</a>
+      <p>© 2026 SSARCandy</p>
+    </footer>
+  </div>
+</body>
+</html>
