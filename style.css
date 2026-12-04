@@ -17,6 +17,10 @@
 }
 
 * { box-sizing: border-box; }
+
+/* Chinese breaks at punctuation, not inside a phrase. */
+:lang(zh) :is(h1, h2, h3, .lede, .status, p, dd, dt, li, figcaption) { word-break: keep-all;
+  overflow-wrap: anywhere; line-break: strict; }
 html { -webkit-text-size-adjust: 100%; }
 
 body {
@@ -45,9 +49,10 @@ a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); ou
 /* Hero */
 .hero { padding: 80px 0 40px; }
 .hero h1 { font-size: 56px; line-height: 1.08; font-weight: 500; letter-spacing: -0.02em;
-  margin: 0; max-width: 14em; text-wrap: balance; }
-.hero .lede { font-size: 19px; line-height: 30px; color: var(--text-2); margin: 20px 0 0;
-  max-width: 36rem; }
+  margin: 0; text-wrap: balance; }
+.hero .lede { font-size: 19px; line-height: 30px; color: var(--text-2); margin: 20px 0 0; }
+/* Desktop: one sentence per line, never broken inside. */
+.hero .lede .line { display: block; }
 .hero .status { margin: 24px 0 0; font-size: 14px; color: var(--text-3); }
 
 /* The panorama: the app's own output, dragged round 360° */
@@ -116,6 +121,7 @@ footer a:hover { color: var(--text); }
   .hero { padding: 48px 0 24px; }
   .hero h1 { font-size: 38px; }
   .hero .lede { font-size: 17px; line-height: 28px; }
+  .hero .lede .line { display: inline; }
   .pano { margin-top: 32px; }
   .pano-view { border-radius: 12px; }
   section { padding: 56px 0; }
