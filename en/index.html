@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SphereCam: 360° photo spheres on your iPhone</title>
-  <meta name="description" content="SphereCam guides you round one spot and stitches a full 360° photo sphere right on your iPhone, offline.">
+  <title>SphereCam | 360° Panorama Camera for iPhone</title>
+  <meta name="description" content="SphereCam is a 360° panorama camera for iPhone with guided capture and on-device stitching. Works fully offline.">
   <link rel="alternate" hreflang="zh-Hant" href="../index.html">
   <link rel="preload" as="image" href="../img/hero.webp">
   <link rel="stylesheet" href="../style.css">
@@ -25,34 +25,34 @@
 
     <main>
       <div class="hero">
-        <h1>Turn twice where you stand, and your iPhone stitches the whole sphere</h1>
-        <p class="lede">A dot shows where to aim next and the shot is taken when you line up. Alignment, seams and blending all happen on the phone: no uploads, no network needed.</p>
-        <p class="status">Beta coming soon on TestFlight, for iPhones with iOS 18 or later</p>
+        <h1>360° panorama camera for iPhone</h1>
+        <p class="lede">Guided capture with on-device alignment, seam finding and blending. Produces equirectangular panoramas up to 16K. Works fully offline; images never leave the device.</p>
+        <p class="status">Currently in closed beta. Requires iOS 18 or later</p>
       </div>
 
       <figure class="pano">
         <div class="pano-view" data-src="../img/hero.webp" tabindex="0" role="img"
-             aria-label="A riverside park at dusk in 360°: grass, a path, and power pylons and a bridge in the distance"></div>
+             aria-label="360° panorama of a riverside park at dusk, with grass, a path, transmission towers and a bridge"></div>
         <figcaption>
-          <span class="facts"><span>2026-11-30, dusk</span><span>14 shots</span><span>16384 × 8192</span><span>iPhone 17</span></span>
-          <span>Drag to look around</span>
+          <span class="facts"><span>2026-11-30</span><span>14 frames</span><span>16384 × 8192</span><span>iPhone 17</span></span>
+          <span>Drag to pan</span>
         </figcaption>
       </figure>
 
       <section>
-        <h2>How it works</h2>
+        <h2>Capture workflow</h2>
         <ol class="steps">
           <li>
-            <h3>Follow the dots</h3>
-            <p>Start with what's in front of you and turn twice, one ring looking up and one looking down: 14 shots for a sphere. Hold steady and it shoots, no shutter to press.</p>
+            <h3>Guided capture</h3>
+            <p>On-screen targets mark each position, and the shutter fires automatically once the device is aligned and steady. Sphere mode takes 14 frames in two rows.</p>
           </li>
           <li>
-            <h3>Back to the camera</h3>
-            <p>The next capture can start right away while stitching runs in the background. A 4K version is ready as soon as the seams are found, and the full size replaces it in place.</p>
+            <h3>Background stitching</h3>
+            <p>The camera is available again as soon as capture ends. A 4K preview is ready once seams are computed, and the full-resolution result replaces it automatically.</p>
           </li>
           <li>
-            <h3>Look around, or share it</h3>
-            <p>The result is a JPEG with 360° panorama metadata: saved to Photos, it turns as a sphere in Google Photos and on Facebook.</p>
+            <h3>Output and sharing</h3>
+            <p>JPEG with GPano metadata, viewable in 360° in Google Photos, on Facebook and in other compatible viewers.</p>
           </li>
         </ol>
       </section>
@@ -60,12 +60,12 @@
       <section>
         <h2>Specs</h2>
         <dl class="specs">
-          <div><dt>Modes</dt><dd>Sphere, panorama, fisheye</dd></div>
-          <div><dt>Output</dt><dd><span class="num">8K–16K</span> by the phone's memory, <span class="num">16384 × 8192</span> on iPhone 17</dd></div>
-          <div><dt>Cameras</dt><dd>Ultra-wide and main together, with the main camera's detail wherever it reaches</dd></div>
-          <div><dt>Low light</dt><dd>Multi-frame capture in dim scenes</dd></div>
-          <div><dt>Network</dt><dd>Not needed, everything runs on the phone</dd></div>
-          <div><dt>Requires</dt><dd>iPhone with iOS 18 or later</dd></div>
+          <div><dt>Capture modes</dt><dd>Sphere, panorama, fisheye</dd></div>
+          <div><dt>Resolution</dt><dd><span class="num">8K–16K</span> depending on device memory; <span class="num">16384 × 8192</span> on iPhone 17</dd></div>
+          <div><dt>Cameras</dt><dd>Ultra Wide and Main captured simultaneously; Main camera imagery used where coverage overlaps</dd></div>
+          <div><dt>Low light</dt><dd>Automatic multi-frame noise reduction</dd></div>
+          <div><dt>Network</dt><dd>Not required; all processing on device</dd></div>
+          <div><dt>Requirements</dt><dd>iPhone with iOS 18 or later</dd></div>
         </dl>
       </section>
     </main>
